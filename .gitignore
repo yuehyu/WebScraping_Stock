@@ -11,4 +11,7 @@ Pipfile.lock
 .venv
 
 # window 本身的套件
-window*.txt
+Window*.txt
+
+# setup 的 .egg-info
+*.egg-info
