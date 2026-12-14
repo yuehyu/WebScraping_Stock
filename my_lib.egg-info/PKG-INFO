@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: my_lib
+Version: 1.0.0
+Summary: A python package template
+Author-email: yuehyu <yuehyu1028@gmail.com>
+Project-URL: Homepage, https://github.com
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown

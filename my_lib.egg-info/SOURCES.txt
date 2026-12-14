@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+my_lib/__init__.py
+my_lib/clients.py
+my_lib/router.py
+my_lib/taifex_crawler.py
+my_lib/tpex_crawler.py
+my_lib/twse_crawler.py
+my_lib.egg-info/PKG-INFO
+my_lib.egg-info/SOURCES.txt
+my_lib.egg-info/dependency_links.txt
+my_lib.egg-info/top_level.txt
