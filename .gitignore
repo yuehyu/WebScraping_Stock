@@ -12,3 +12,6 @@ Pipfile.lock
 
 # window 本身的套件
 Window*.txt
+
+# setup 的 .egg-info
+*.egg-info
